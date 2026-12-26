@@ -1,4 +1,27 @@
-# GitHub Repository Bootstrap
+# ReflectWellMesh
+
+**Status: candidate — product readiness is deferred.**
+
+ReflectWellMesh is a proposed non-clinical emotional-reflection companion for private journaling, self-awareness, and supportive everyday routines. Its intended role is to help people reflect on their own experiences—not to assess, diagnose, or treat mental-health conditions.
+
+This repository is a prepared engineering foundation only. It does not implement journaling, emotion inference, coaching, clinical assessment, or support workflows. No user research, validated content, production messaging integration, or safety evaluation is connected.
+
+## Product readiness boundary
+
+Product implementation remains deferred until the project has:
+- A named accountable owner and direct evidence for distinct users, buyers, and validated everyday workflows.
+- A precise non-clinical intended-purpose statement and explicit exclusions for diagnosis, therapy, treatment, and crisis response.
+- A documented safety model for distress disclosures, self-harm/crisis language, escalation boundaries, and clear directions to qualified/local support without pretending to provide emergency care.
+- Privacy-by-design for highly personal journal content: data minimization, user control, consent, encryption, access controls, retention/deletion, export, and incident response.
+- A clear decision on whether any content is processed locally or by external AI providers, with transparent data handling and no training-use assumptions.
+- Permissioned evaluation datasets, bias/error analysis across language and cultural contexts, red-team scenarios, and human-reviewed safety tests.
+- A documented non-overlap boundary against existing portfolio capabilities, plus an approved distribution and support model.
+
+**Naming status:** ReflectWellMesh is provisional and not legally or commercially cleared. Persian-language suitability, comparator, and trademark checks remain open.
+
+Do not use this repository as a clinical service, therapy substitute, diagnosis tool, or crisis-response channel. Do not commit real journal entries or other sensitive personal content. No mental-health benefit, clinical effectiveness, or safety certification is claimed.
+
+---
 
 [GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
 
